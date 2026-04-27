@@ -1,0 +1,25 @@
+<DOCTYPE! html>
+    <html>
+        <head>
+<title>meu site com Renan</title>
+</head>
+        <style>
+            p1{color: hotpink;}
+            p2{color: blueviolet;}
+            p3{color: darkgreen;}
+        </style>
+        <body>
+            <h1>Meus desenhos de infância</h1>
+            <hr>
+            <h2>Moranguinho</h2>
+            <p1>Moranguinho, a versão de <strong>2005</strong>, foi um desenho que não só fez parte da <strong>minha</strong> infância, mas também<br>
+            da de muitas crianças. Até hoje, quando eu assisto, me trás nostalgia.</p1>
+            <hr>
+            <h2>My Little Pony</h2>
+            <p2>Esse é um desenho que até hoje faz sucesso entre as crianças. Fala sobre a amizade e o trabalho em que equipe, <br>
+            <strong>apesar de hoje em dia eu <i>odiar</i> trabalho em equipe.</strong></p2>
+            <hr>
+            <h2>Irmãos Kratts</h2>
+            <p3>provavelmente o motivo de eu querer seguir a área de biologia (animal). É um desenho bastante instrutivo e divertido.</p3>
+        </body>
+    </html>

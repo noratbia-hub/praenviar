@@ -1,0 +1,22 @@
+<DOCTYPE! html>
+    <html>
+        <head>meu site com Renan</head>
+        <style>
+            p1{color: hotpink;}
+            i{color: blue;}
+            body{background-color: rgb(101, 101, 98);}
+        </style>
+        <body>
+            <h1>Beatriz Siqueira Norat Pinheiro</h1>
+            <hr>
+            <h2>Sobre minha pessoa</h2>
+            <p1>Eu sempre gostei de ficar sozinha e brincar com coisas manuais, como aqueles bloquinhos com desenhos de construção.<br>
+            Eu gosto de roxo, azul, rosa, e a mistura (à lápis) de rosa claro com roxo; <i>o rosa tem que ir por baixo, se não ele não aparece.</i><br>
+            Gosto de morango, maçã verde e kiwi (nessa ordem). Prata é mil vezes superior a dourado/cobre. Gosto de animais no geral.</p1><br>
+            <a href="friv.com">meu site favorito 1</a><br>
+            <a href="https://oceanofpdf.com/">meu site favorito 2</a><br>
+            <center>
+                <img src="https://i.pinimg.com/736x/d0/fb/e8/d0fbe8509eb95f9572b4bd0ed2a96632.jpg">
+                </center>
+        </body>
+    </html>

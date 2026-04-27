@@ -1,0 +1,44 @@
+<DOCTYPE! html>
+    <html>
+        <head>
+            <title>trabalho de renan</title>
+        </head>
+        <body>
+            <h1>Meus hobbies</h1>
+            <ul>
+                <li>Ler</li>
+                <li>Ouvir música</li>
+                <li>Ver YouTube</li>
+                <li>Desenhar</li>
+                <li>Ver animes</li>
+            </ul>
+            <hr>
+            <h1>Meus horários</h1>
+            <table>
+                <tr>
+                    <th>Professor(a)</th>
+                    <th>Matéria</th>
+                </tr>
+                <tr>
+                    <td>Kácio</td>
+                    <td>Matemática</td>
+                </tr>
+                <tr>
+                    <td>Danilo</td>
+                    <td>Espanhol</td>
+                </tr>
+                <tr>
+                    <td>Renan</td>
+                    <td>Prog. Web</td>
+                </tr>
+                <tr>
+                    <td>Ewerton</td>
+                    <td>Química</td>
+                </tr>
+                <tr>
+                    <td>Simone</td>
+                    <td>Biologia</td>
+                </tr>
+            </table>
+        </body>
+    </html>
